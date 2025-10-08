@@ -1,0 +1,6 @@
+@RacingDigital.RaceManager.Services.WebApi_HostAddress = http://localhost:5278
+
+GET {{RacingDigital.RaceManager.Services.WebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
